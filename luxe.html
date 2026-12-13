@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUXE STORE | Modern Fashion</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+</head>
+
+<body class="bg-white text-gray-900">
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="bg-black text-white text-center py-3 text-xs tracking-widest">
+        FREE SHIPPING ON ORDERS ABOVE RS. 5,000
+    </div>
+
+
+    <!-- NAVBAR START -->
+
+    <header class="bg-[#F8F5F0] border-b border-[#E9DFD2]">
+
+        <nav class="max-w-7xl mx-auto px-6 md:px-12 py-5 flex flex-col md:flex-row items-center justify-between gap-5">
+
+            <!-- LOGO -->
+
+            <a href="#home" class="text-3xl font-bold tracking-widest">
+                LUXE.
+            </a>
+
+
+            <!-- NAVIGATION LINKS -->
+
+            <div class="flex flex-wrap justify-center gap-5 md:gap-8 text-sm font-medium">
+
+                <a href="#home" class="hover:text-[#B08D68] transition">Home</a>
+
+                <a href="#shop" class="hover:text-[#B08D68] transition">Shop</a>
+
+                <a href="#categories" class="hover:text-[#B08D68] transition">Categories</a>
+
+                <a href="#about" class="hover:text-[#B08D68] transition">About</a>
+
+                <a href="#contact" class="hover:text-[#B08D68] transition">Contact</a>
+
+            </div>
+
+
+            <!-- SEARCH AND CART -->
+
+            <div class="flex items-center gap-5">
+
+                <!-- SEARCH -->
+
+                <a href="#shop" class="flex items-center gap-2 text-gray-700 hover:text-[#B08D68] transition">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                        <circle cx="11" cy="11" r="8"></circle>
+
+                        <path d="m21 21-4.35-4.35"></path>
+
+                    </svg>
+
+                    <span>Search</span>
+
+                </a>
+
+
+                <!-- CART -->
+
+                <a href="#shop"
+                    class="flex items-center gap-2 bg-black text-white px-5 py-3 hover:bg-[#B08D68] transition">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                        <circle cx="9" cy="21" r="1"></circle>
+
+                        <circle cx="20" cy="21" r="1"></circle>
+
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+
+                    </svg>
+
+                    <span>Cart (0)</span>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- NAVBAR END -->
+
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="bg-[#F8F5F0]">
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 items-center">
+
+            <div class="px-8 md:px-16 py-16 md:py-24">
+
+                <p class="text-sm tracking-[0.3em] text-[#A17C59] mb-5">
+                    THE NEW COLLECTION
+                </p>
+
+                <h1 class="heading-font text-5xl md:text-7xl leading-tight mb-6">
+                    Elegance in Every Detail.
+                </h1>
+
+                <p class="text-gray-600 leading-7 mb-8 max-w-md">
+                    Discover timeless fashion designed for modern
+                    individuals. Explore our latest collection and
+                    redefine your everyday style.
+                </p>
+
+                <a href="#shop"
+                    class="inline-block bg-black text-white px-9 py-4 text-sm tracking-widest hover:bg-[#A17C59] transition">
+                    SHOP NOW
+                </a>
+
+            </div>
+
+            <div class="h-full min-h-[400px]">
+
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1000"
+                    alt="Luxury fashion collection" class="w-full h-full object-cover min-h-[400px]">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section id="categories" class="py-20 px-6 md:px-12">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-12">
+
+                <p class="text-xs tracking-[0.3em] text-[#A17C59] mb-3">
+                    EXPLORE OUR COLLECTION
+                </p>
+
+                <h2 class="heading-font text-4xl md:text-5xl">
+                    Shop By Category
+                </h2>
+
+            </div>
+
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-7">
+
+                <a href="#shop" class="group">
+
+                    <div class="overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
+                            alt="Women's fashion"
+                            class="w-full h-[380px] object-cover group-hover:scale-105 transition duration-500">
+
+                    </div>
+
+                    <h3 class="heading-font text-2xl mt-5">Women</h3>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        Explore women's collection
+                    </p>
+
+                </a>
+
+
+                <a href="#shop" class="group">
+
+                    <div class="overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700"
+                            alt="Men's fashion"
+                            class="w-full h-[380px] object-cover group-hover:scale-105 transition duration-500">
+
+                    </div>
+
+                    <h3 class="heading-font text-2xl mt-5">Men</h3>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        Discover men's collection
+                    </p>
+
+                </a>
+
+
+                <a href="#shop" class="group">
+
+                    <div class="overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700"
+                            alt="Fashion accessories"
+                            class="w-full h-[380px] object-cover group-hover:scale-105 transition duration-500">
+
+                    </div>
+
+                    <h3 class="heading-font text-2xl mt-5">Accessories</h3>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        Complete your look
+                    </p>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PRODUCTS -->
+
+    <section id="shop" class="bg-[#F8F5F0] py-20 px-6 md:px-12">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-12">
+
+                <p class="text-xs tracking-[0.3em] text-[#A17C59] mb-3">
+                    HANDPICKED FOR YOU
+                </p>
+
+                <h2 class="heading-font text-4xl md:text-5xl">
+                    Featured Products
+                </h2>
+
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-7">
+
+
+                <!-- PRODUCT 1 -->
+
+                <div class="bg-white">
+
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="Classic handbag"
+                        class="w-full h-64 md:h-80 object-cover">
+
+                    <div class="p-4">
+
+                        <h3 class="font-medium">Classic Handbag</h3>
+
+                        <p class="text-sm text-gray-500 mt-2">
+                            Rs. 3,500
+                        </p>
+
+                        <button
+                            class="w-full bg-black text-white py-3 mt-4 text-xs tracking-widest hover:bg-[#A17C59] transition">
+                            ADD TO CART
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+
+                <div class="bg-white">
+
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Elegant shoes"
+                        class="w-full h-64 md:h-80 object-cover">
+
+                    <div class="p-4">
+
+                        <h3 class="font-medium">Elegant Shoes</h3>
+
+                        <p class="text-sm text-gray-500 mt-2">
+                            Rs. 4,200
+                        </p>
+
+                        <button
+                            class="w-full bg-black text-white py-3 mt-4 text-xs tracking-widest hover:bg-[#A17C59] transition">
+                            ADD TO CART
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+
+                <div class="bg-white">
+
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="Casual outfit"
+                        class="w-full h-64 md:h-80 object-cover">
+
+                    <div class="p-4">
+
+                        <h3 class="font-medium">Casual Outfit</h3>
+
+                        <p class="text-sm text-gray-500 mt-2">
+                            Rs. 5,000
+                        </p>
+
+                        <button
+                            class="w-full bg-black text-white py-3 mt-4 text-xs tracking-widest hover:bg-[#A17C59] transition">
+                            ADD TO CART
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+
+                <div class="bg-white">
+
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Classic watch"
+                        class="w-full h-64 md:h-80 object-cover">
+
+                    <div class="p-4">
+
+                        <h3 class="font-medium">Classic Watch</h3>
+
+                        <p class="text-sm text-gray-500 mt-2">
+                            Rs. 6,500
+                        </p>
+
+                        <button
+                            class="w-full bg-black text-white py-3 mt-4 text-xs tracking-widest hover:bg-[#A17C59] transition">
+                            ADD TO CART
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about" class="py-20 px-6 md:px-12">
+
+        <div class="max-w-5xl mx-auto text-center">
+
+            <p class="text-xs tracking-[0.3em] text-[#A17C59] mb-4">
+                OUR STORY
+            </p>
+
+            <h2 class="heading-font text-4xl md:text-5xl mb-7">
+                Fashion That Defines You
+            </h2>
+
+            <p class="text-gray-600 leading-8 max-w-3xl mx-auto">
+                At LUXE STORE, we believe fashion is more than just
+                clothing. It is a way to express your personality.
+                Our collection combines timeless elegance with
+                modern designs to bring you a unique shopping experience.
+            </p>
+
+            <a href="#shop"
+                class="inline-block mt-8 border border-black px-9 py-4 text-sm tracking-widest hover:bg-black hover:text-white transition">
+                DISCOVER MORE
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+
+    <section class="bg-[#E9DFD2] py-16 px-6">
+
+        <div class="max-w-2xl mx-auto text-center">
+
+            <h2 class="heading-font text-4xl mb-4">
+                Join Our Newsletter
+            </h2>
+
+            <p class="text-gray-600 text-sm mb-8">
+                Subscribe to receive updates about new collections and offers.
+            </p>
+
+            <form class="flex flex-col sm:flex-row gap-3">
+
+                <input type="email" placeholder="Enter your email address"
+                    class="flex-1 px-5 py-4 outline-none border border-gray-300">
+
+                <button type="button"
+                    class="bg-black text-white px-8 py-4 text-sm tracking-widest hover:bg-[#A17C59] transition">
+                    SUBSCRIBE
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer id="contact" class="bg-black text-white py-14 px-6 md:px-12">
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+
+
+            <div>
+
+                <h2 class="text-3xl font-bold tracking-widest mb-5">
+                    LUXE.
+                </h2>
+
+                <p class="text-gray-400 text-sm leading-7">
+                    Discover timeless fashion and redefine your personal style.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3 class="font-semibold mb-5">Quick Links</h3>
+
+                <div class="flex flex-col gap-3 text-sm text-gray-400">
+
+                    <a href="#home" class="hover:text-white">Home</a>
+
+                    <a href="#shop" class="hover:text-white">Shop</a>
+
+                    <a href="#about" class="hover:text-white">About Us</a>
+
+                    <a href="#contact" class="hover:text-white">Contact</a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <h3 class="font-semibold mb-5">Customer Care</h3>
+
+                <div class="flex flex-col gap-3 text-sm text-gray-400">
+
+                    <a href="#" class="hover:text-white">Shipping Policy</a>
+
+                    <a href="#" class="hover:text-white">Return Policy</a>
+
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+
+                    <a href="#" class="hover:text-white">FAQs</a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <h3 class="font-semibold mb-5">Contact Us</h3>
+
+                <div class="flex flex-col gap-3 text-sm text-gray-400">
+
+                    <p>Email: hello@luxestore.com</p>
+
+                    <p>Phone: +92 300 0000000</p>
+
+                    <p>Pakistan</p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="max-w-7xl mx-auto border-t border-gray-700 mt-12 pt-7 text-center">
+
+            <p class="text-gray-400 text-xs">
+                © 2026 LUXE STORE. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
